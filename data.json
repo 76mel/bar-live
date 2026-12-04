@@ -1,10 +1,10 @@
 {
-  "fetched": "2026-12-03T19:46:49.195354Z",
+  "fetched": "2026-12-04T10:00:08.239578Z",
   "wind": [
-    "Mean Speed 1.7 kn (F1)",
-    "Highest Gust 2.1 kn (FL)",
-    "Direction ENE",
-    "Direction Deviation 6 degrees"
+    "Mean Speed 5.6 kn (F2)",
+    "Highest Gust 6.5 kn (F2)",
+    "Direction E",
+    "Direction Deviation 4 degrees"
   ],
   "sea": [
     "Tidal Height",
@@ -13,14 +13,14 @@
     "Wave Height (mean)",
     "Wave Height (maximum)",
     "Wave Periodicity",
-    "3.84m",
-    "113\u00b0C",
-    "0.28m",
-    "0.35m",
+    "3.47m",
+    "11.29",
+    "0.25 m",
+    "0.3m",
     "14s"
   ],
   "atmos": [
     "Air Temperature 1000\u00b0C",
-    "Barometric Pressure 1033.1 mb"
+    "Barometric Pressure 1034.8 mb"
   ]
 }
