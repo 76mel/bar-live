@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T19:50:46.900208Z",
+  "fetched": "2026-12-17T23:09:12.563926Z",
   "wind": [
     "Direction N",
     "Direction Deviation 0 degrees"
@@ -11,12 +11,12 @@
     "Wave Height (mean)",
     "Wave Height (maximum)",
     "Wave Periodicity",
-    "2.87m",
-    ".07 m",
-    "10.7\u00b0C",
-    "0.94m",
-    "112m",
-    "Bs"
+    "1.88m",
+    "0.12m",
+    "10.6\u00b0C",
+    "1.36m",
+    "1.63m",
+    "6s"
   ],
   "atmos": []
 }
